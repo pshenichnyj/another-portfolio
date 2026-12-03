@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /css/
+Disallow: /js/
+Disallow: /images/
+
+Allow: /
+
+Sitemap: https://ТВОЙ-ЛОГИН.github.io/8/sitemap.xml
