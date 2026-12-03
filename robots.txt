@@ -5,4 +5,4 @@ Disallow: /images/
 
 Allow: /
 
-Sitemap: https://ТВОЙ-ЛОГИН.github.io/8/sitemap.xml
+Sitemap: https://pshenichnyj.github.io/another-portfolio/sitemap.xml
